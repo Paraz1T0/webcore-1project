@@ -1,217 +1,214 @@
-
 @font-face {
-    font-family: barlow;
-    src: url(barlow/barlow-regular.otf);
+  font-family: barlow;
+  src: url(barlow/barlow-regular.otf);
 }
-body{
-    background-color:#EFF6FF
+body {
+  background-color: #eff6ff;
 }
 div.container {
-    display: flex;
-    width:91%;;
-    margin: 5% auto; 
+  display: flex;
+  width: 91%;
+  margin: 5% auto;
 }
 
 div.left-column {
-    width: 50%;
-    height: 800px;
-    background-color: blue;
+  width: 55%;
+  height: 800px;
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 div.right-column {
-    width: 50%;
-    height: 800px;
-    display: grid;
-    justify-content: center;
-    align-content: start;
-    background-color: #FFFFFF;
+  width: 45%;
+  height: 800px;
+  display: grid;
+  justify-content: center;
+  align-content: start;
+  background-color: #ffffff;
 }
-
 
 button img {
-    width: 15px;
-    height: 15px;
-    position: absolute;
-    left: 11px;
+  width: 15px;
+  height: 15px;
+  position: absolute;
+  left: 11px;
 }
 
-button.Facebook {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background-color: #255A9B;
-    font-family: barlow;
-    color: white;
-    border: none;
-    width: 190px;
-    height: 31px;
-    position: relative;
-    margin-right: 30px;
+button.facebook {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #255a9b;
+  font-family: barlow;
+  color: white;
+  border: none;
+  width: 190px;
+  height: 31px;
+  position: relative;
+  margin-right: 30px;
 }
 
-button.Linkedin {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background-color: #0076B6;
-    font-family: barlow;
-    color: white;
-    border: none;
-    width: 190px;
-    height: 31px;
-    position: relative;
+button.linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #0076b6;
+  font-family: barlow;
+  color: white;
+  border: none;
+  width: 190px;
+  height: 31px;
+  position: relative;
 }
 
 div.or-separator {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin: 20px 0;
-    font-size:10px;
-    margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 10px;
+  margin-top: 40px;
 }
 
 div.or-separator hr {
-    flex: 1;
-    max-width: 100px;
-    margin: 0;
-    border: none;
-    border-top: 2px solid #EFF6FF;
-    
+  flex: 1;
+  max-width: 100px;
+  margin: 0;
+  border: none;
+  border-top: 2px solid #eff6ff;
 }
 
 h1 {
-    font-family: barlow;
-    font-size: 22px;
-    color: #7B8A92;
-    margin-bottom: 0px;
-    margin-top:80px
+  font-family: barlow;
+  font-size: 22px;
+  color: #7b8a92;
+  margin-bottom: 0px;
+  margin-top: 80px;
 }
 
 p.first-paragraph {
-    font-family: barlow;
-    font-size: 16px;
-    color: #96A5B1;
-    margin-bottom: 40px;
-    margin-top: 12px;
+  font-family: barlow;
+  font-size: 16px;
+  color: #96a5b1;
+  margin-bottom: 40px;
+  margin-top: 12px;
 }
 
 div.formfield {
-   display: flex;
-    flex-direction: column;
-    border: 1px solid #EEEEEE;
-    width: 45%;
-    border-color: #EEEEEE;
-    
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #eeeeee;
+  width: 45%;
+  border-color: #eeeeee;
 }
 
-input{
-    border: none;
+input {
+  border: none;
 }
 div.formfields {
-    display: flex;
-    flex-direction: row;
-    gap: 31px;
-    justify-content: center;
-    margin-top: 40px;
-    
+  display: flex;
+  flex-direction: row;
+  gap: 31px;
+  justify-content: center;
+  margin-top: 40px;
 }
 
 div.formfield:focus-within {
-    border-left: 2px solid deepskyblue;
-
+  border-left: 2px solid deepskyblue;
 }
 
 div.formfield input:focus {
-    outline: 1px dashed gray;
+  outline: none;
 }
 
 div.formfield label {
-    font-size: 12px;
-    padding-left: 5px;
-    color: #AFAFAF;
+  font-size: 12px;
+  padding-left: 5px;
+  color: #afafaf;
+  padding-top: 4px;
 }
-h2{
-    font-size: 18px;
-    margin-top: 50px;
-    color: #7B8A92;
-    margin-top: 50px;
-    margin-bottom: 0px;
+h2 {
+  font-size: 18px;
+  margin-top: 50px;
+  color: #7b8a92;
+  margin-top: 50px;
+  margin-bottom: 0px;
 }
 
 p.second-paragraph {
-    font-size: 13px;
-    color:#96A5B1;
-    margin-top: 10px;
-    margin-bottom: 40px;
+  font-size: 13px;
+  color: #96a5b1;
+  margin-top: 10px;
+  margin-bottom: 40px;
 }
 
 div.investor-desc label {
-    font-size: 13px;
-    color: #2A4A5C;
-    
+  font-size: 13px;
+  color: #2a4a5c;
 }
 .info {
-    display: inline-flex;
-    font-size: 7px;
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    border: 1px solid currentColor;
-    justify-content: center;
-    align-items: center;
-    position:relative;
-    top:-1px;
-    color:#AFAFAF;
+  display: inline-flex;
+  font-size: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: -1px;
+  color: #afafaf;
 }
 
 .info:hover ~ .tooltip {
-    display: block;
+  display: block;
 }
 
-
-
-.tooltip  {
-    display: none;
-    position: absolute;
-    padding: 10px;
-    background-color:white;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-    font-size: 12px;
-    color: #AFAFAF;
-    width:180px;
-    margin-top: 15px;
+.tooltip {
+  display: none;
+  position: absolute;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+  color: #afafaf;
+  width: 180px;
+  margin-top: 15px;
 }
 
 .investor-desc {
-    display: flex;
-    gap: 40px;
-    align-items: center;
+  display: flex;
+  gap: 40px;
+  align-items: center;
 }
 
 .terms {
-    margin-top: 15px;
-    font-size: 12px;
-    color: #AFAFAF;
-
+  margin-top: 15px;
+  font-size: 12px;
+  color: #afafaf;
 }
 
 .terms a {
-    color:#6ec8f9;
+  color: #6ec8f9;
 }
 
 .investor-desc:has(.info:hover) {
-    padding-bottom: 100px;
+  padding-bottom: 100px;
 }
 .create-account {
-    width: 190px;
-    height: 35px;
-    background-color: #3698FB;
-    color:white;
-    border-radius: 5px;
-    border: none;
-    margin-top: 50px;
+  width: 190px;
+  height: 35px;
+  background-color: #3698fb;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  margin-top: 50px;
+}
+.logo {
+  width: 120px;
+  margin: 30px;
 }
