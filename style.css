@@ -14,7 +14,7 @@ div.container {
 div.left-column {
   width: 55%;
   height: 800px;
-  background-image: url("bg.jpg");
+  background-image: url("img/bg.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -190,6 +190,7 @@ div.investor-desc label {
   margin-top: 15px;
   font-size: 12px;
   color: #afafaf;
+  
 }
 
 .terms a {
@@ -211,4 +212,8 @@ div.investor-desc label {
 .logo {
   width: 120px;
   margin: 30px;
+}
+
+.terms input{
+  margin-right: 8px;
 }
