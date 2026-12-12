@@ -217,3 +217,8 @@ div.investor-desc label {
 .terms input{
   margin-right: 8px;
 }
+
+input[type="email"],
+input[type="password"] {
+    padding: 4px 8px;
+}
